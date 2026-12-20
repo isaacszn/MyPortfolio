@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: "DM Mono";
+    src: url("./assets/fonts/DMMono-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Playfair Display";
+    src: url("./assets/fonts/PlayfairDisplay-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Playfair Display Medium Italic";
+    src: url("./assets/fonts/PlayfairDisplay-MediumItalic.ttf");
+}
+
+@font-face {
+    font-family: "Playfair Display Bold";
+    src: url("./assets/fonts/PlayfairDisplay-Bold.ttf");
+}
+
+@font-face {
+    font-family: "DM Mono Medium";
+    src: url("./assets/fonts/DMMono-Medium.ttf");
+}
+
+@keyframes glow {
+    from {
+        /* nothing to put here */
+    }
+
+    to {
+        background-color: green;
+    }
+}
+
+.font-playfairdisplay-regular {
+    font-family: "Playfair Display", sans-serif;
+}
+
+.font-playfairdisplay-italic {
+    font-family: "Playfair Display Medium Italic", sans-serif;
+}
+
+.font-dmmono-regular {
+    font-family: "DM Mono", sans-serif;
+}
+
+.font-playfairdisplay-bold {
+    font-family: "Playfair Display Bold", sans-serif;
+}
+
+.font-dmmono-medium {
+    font-family: "DM Mono Medium", sans-serif;
+}
+
+.glower {
+    animation-name: glow;
+    animation-duration: 1.2s;
+    animation-iteration-count: infinite;
+}
