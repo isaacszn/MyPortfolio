@@ -1,25 +1,20 @@
+import Footer from "../layouts/Footer"
 import { Mail } from "lucide-react"
 
 const Contact = () => {
   return (
     <>
-      <div className="ml-6 w-[95%] lg:ml-17">
-        <h1 className="flex items-center gap-2 mt-20 text-black font-bold font-dmmono-regular text-sm w-[80%]">
-          <span className="block bg-blue-700 rounded-full w-1.5 h-1.5"></span>
-          contact me
-        </h1>
+      <section id="contact" className="bg-[url('./assets/images/contact-bg.png')] bg-cover bg-center bg-no-repeat mt-20 mb-10 border border-gray-400 flex flex-col items-center justify-center rounded-2xl pt-10 px-4 mx-auto w-[95%] md:w-[50%] lg:w-[40%]">
+        <h1 className="text-black text-center text-2xl font-bold">Get in touch</h1>
+        <p className="mt-3 text-lg text-center">Got a project you want to build or want to discuss?</p>
 
-        <h2 className="mt-5 font-dmmono-regular font-bold w-[90%] lg:w-[60%] lg:text-[20px]">Want to talk? Got something to build? Let's build —  websites, PWAs .etc.</h2>
+        <section className="mt-5 flex flex-wrap justify-center gap-2">
+          <a href="mailto:isaaczik9@gmail.com" className="flex items-center gap-1 justify-center bg-blue-700 rounded-2xl text-white py-3 px-3 font-bold hover:bg-blue-800 cursor-pointer transition"><Mail size={18} /> Send an e-mail</a>
+          <a href="https://wa.me/+234916608124" className="bg-green-700 rounded-2xl text-white py-3 px-3 font-bold hover:bg-green-800 cursor-pointer transition">Send message</a>
+        </section>
 
-        <p className="mt-5 w-[90%]">
-          Send an e-mail to <a href="mailto:isaaczik9@gmail.com" className="font-bold text-black underline">isaaczik9@gmail.com</a>
-        </p>
-
-        <p className="mt-5 lg:text-lg w-[90%] lg:w-[80%]">
-          Reach me out via <a href="https://wa.me/+2349166608124" className="font-bold text-black underline hover:scale-[105%] transition">WhatsApp</a> too.</p>
-
-        <p className="mt-5 w-[90%] lg:text-lg">I'm open to remote roles and internships, hackathons .etc.</p>
-      </div>
+        <Footer />
+      </section>
     </>
   )
 }

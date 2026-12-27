@@ -4,29 +4,15 @@ html {
   scroll-behavior: smooth;
 }
 
+/* FONT DECLARATION / IMPORTATION */
 @font-face {
     font-family: "DM Mono";
     src: url("./assets/fonts/DMMono-Regular.ttf");
 }
 
 @font-face {
-    font-family: "Playfair Display";
-    src: url("./assets/fonts/PlayfairDisplay-Regular.ttf");
-}
-
-@font-face {
-    font-family: "Playfair Display Medium Italic";
-    src: url("./assets/fonts/PlayfairDisplay-MediumItalic.ttf");
-}
-
-@font-face {
-    font-family: "Playfair Display Bold";
-    src: url("./assets/fonts/PlayfairDisplay-Bold.ttf");
-}
-
-@font-face {
-    font-family: "DM Mono Medium";
-    src: url("./assets/fonts/DMMono-Medium.ttf");
+    font-family: "Sans";
+    src: url("./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf");
 }
 
 @keyframes glow {
@@ -35,28 +21,18 @@ html {
     }
 
     to {
-        background-color: green;
+        background-color: #fff3e2;
     }
 }
 
-.font-playfairdisplay-regular {
-    font-family: "Playfair Display", sans-serif;
-}
 
-.font-playfairdisplay-italic {
-    font-family: "Playfair Display Medium Italic", sans-serif;
-}
-
+/* CUSTOM CLASSES */
 .font-dmmono-regular {
-    font-family: "DM Mono", sans-serif;
+    font-family: "DM Mono", monospace;
 }
 
-.font-playfairdisplay-bold {
-    font-family: "Playfair Display Bold", sans-serif;
-}
-
-.font-dmmono-medium {
-    font-family: "DM Mono Medium", sans-serif;
+.font-sans {
+    font-family: "Sans", sans-serif;
 }
 
 .glower {

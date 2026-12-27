@@ -1,12 +1,13 @@
 import Experience from "../components/Experience"
+import { Briefcase } from "lucide-react"
 
 const WorkExperience = () => {
   return (
     <>
-      <div className="ml-6 lg:ml-17">
-        <h1 className="flex items-center gap-2 mt-20 text-black font-bold font-dmmono-regular text-sm w-[80%]">
-          <span className="block bg-blue-700 rounded-full w-1.5 h-1.5"></span>
-          work experience
+      <section className="mt-20 ml-5 w-[90%] lg:ml-50 lg:w-[65%]">
+        <h1 className="flex items-center gap-2 text-2xl text-black font-bold">
+          <Briefcase className="text-gray-800" size={40} strokeWidth={1.5} />
+          Work Experience
         </h1>
 
         <section>
@@ -14,7 +15,7 @@ const WorkExperience = () => {
 
           <Experience name="MicroTech Africa" type="Contract" role="Tutor" things_i_did="Introduced 20+ students to front-end development. Tutored students on how to build front-end web interfaces and pages with HTML/CSS/JavaScript. Led students on a hands-on coding session building a basic front-end web interface from scratch. Examined the students on what they’ve learned so far and 90% passed the assignments and examinations." duration="January 2026 - March 2026" />
         </section>
-      </div>
+      </section>
     </>
   )
 }

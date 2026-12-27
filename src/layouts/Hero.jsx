@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react"
 import Image from "../assets/images/avatar.png"
-import { FileUser } from "lucide-react"
+import { FileText } from "lucide-react"
 
 const Hero = () => {
   const titles = ["Software Developer", "Front-End Developer", "Programmer", "Problem Solver"]
@@ -9,26 +9,19 @@ const Hero = () => {
 
   return (
     <>
-      <header className="w-[90%] mt-60 ml-6 lg:ml-17">
+      <img src={Image} alt="My avatar" className="mt-20 border border-gray-400 rounded-full w-[150px] h-[150px] mx-auto hover:scale-[105%] transition" title="My avatar" />
 
-        <div className="flex items-center justify-between w-[90%] lg:w-[70%]">
-            <img src={Image} alt="My pic" className="rounded-2xl border border-gray-500 h-[60px] w-[60px] hover:scale-[105%] transition lg:h-[150px] lg:w-[150px]" />
+      <header className="mt-2 flex flex-col items-center justify-center">
+        <p className="text-4xl text-black font-bold text-center">Hey, I'm Ugochukwu Isaac</p>
+        <p className="text-2xl text-gray text-center">Software Developer</p>
+        <p className="mt-1 text-lg text-center">I build websites, web apps, and a few other types of softwares.</p>
 
-            <span className="text-[12px] flex items-center gap-2 border border-gray-300 bg-gray-100 rounded-2xl px-1">
-              <span className="glower bg-green-100 rounded-full w-2 h-2 transition"></span>
-              Open to remote roles
-            </span>
-        </div>
-
-        <h1 className="font-dmmono-regular mt-10">
-          <p className="text-[30px] font-bold text-black lg:text-6xl">Hi! I'm Ugochukwu Isaac</p>
-          <p className="text-base text-gray-900 lg:text-xl">Software Developer</p>
-        </h1>
-
-        <div className="text-md flex items-center underline mt-5 gap-1 hover:scale-y-[105%] transition lg:text-lg">
-            <FileUser size={20} />
-            <span><a href="Ugochukwu-Isaac-Resume.pdf" target="_blank">My Resume</a></span>
-        </div>
+        <section className="mt-5 flex items-center gap-5">
+          <a href="#contact" className="mt-5 flex gap-1 border border-blue-700 bg-blue-700 rounded-2xl px-5 py-3.5 font-bold text-white hover:bg-blue-800 hover:border-blue-800 transition cursor-pointer">Hire me!</a>
+          <a href="/Ugochukwu-Isaac-Resume.pdf" target="_blank" className="mt-5 flex items-center gap-1 border border-gray-400 bg-blue-white rounded-2xl px-5 py-3.5 font-bold text-black transition cursor-pointer"><FileText size={20} /> My resume</a>
+          {/*<a href="/Ugochukwu-Isaac-Resume.pdf" className="text-center text-blue-700 font-bold underline hover:no-underline transition">Hire me!</a>
+          <a href="/Ugochukwu-Isaac-Resume.pdf" className="text-center text-black font-bold underline hover:no-underline transition">My resume</a>*/}
+        </section>
       </header>
     </>
   )

@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 TODO.md
+.aider*
 
 # Editor directories and files
 .vscode/*
