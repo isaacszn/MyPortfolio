@@ -1,8 +1,11 @@
+import Image from "../assets/images/hero.svg"
+
 const About = () => {
   return (
     <>
       <section className="mt-20 ml-5 w-[90%] lg:ml-50 lg:w-[65%]">
         <h1 className="flex items-center text-2xl text-black font-bold">
+          <img src={Image} alt="My photo" className=" rotate-[25deg] w-[50px] h-[50px]" />
           Me in a nutshell
         </h1>
 
